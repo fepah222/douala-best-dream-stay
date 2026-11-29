@@ -20,13 +20,13 @@ export const Route = createFileRoute("/bonamoussadi")({
       {
         name: "description",
         content:
-          "14 ultra-modern studios and 3 luxury 2-bedroom apartments at Bonamoussadi, Santa Barbara, Douala — with conference hall and secure parking.",
+          "14 furnished studios and 3 two-bedroom apartments in Santa Barbara, Bonamoussadi, Douala, with a conference hall and parking.",
       },
       { property: "og:title", content: "Bonamoussadi Guest House — Premium Suites in Douala" },
       {
         property: "og:description",
         content:
-          "Premium suites, redefined hospitality: panoramic city views, onsite conference hall, secure private parking.",
+          "Furnished studios and apartments in Bonamoussadi, with a conference hall and parking.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -50,49 +50,49 @@ const gallery: GalleryItem[] = [
 const features = [
   {
     src: images.bonaBedroom1,
-    title: "Ultra-Modern Studios",
-    text: "14 elegant studios with premium finishes, private balcony, and panoramic city views.",
+    title: "Furnished Studios",
+    text: "14 furnished studios. Contact us to confirm room details and availability.",
   },
   {
     src: images.bonaLounge,
-    title: "Luxury 2-Bedroom Apartments",
-    text: "3 spacious apartments — perfect for families or executive stays with full comfort.",
+    title: "Two-Bedroom Apartments",
+    text: "Three apartments with space for families, groups, or longer stays.",
   },
   {
     src: images.bonaSalon,
     title: "Onsite Conference Hall",
-    text: "State-of-the-art, fully equipped venue for seminars, meetings, and events.",
+    text: "A conference hall for meetings, seminars, and small events.",
   },
   {
     src: images.bonaBalcony,
     title: "Secure Private Parking",
-    text: "Hassle-free parking in a prime, sophisticated neighborhood.",
+    text: "Parking available for guests.",
   },
 ];
 
 const amenities: Amenity[] = [
-  { Icon: Wifi, title: "High-Speed Wi-Fi", text: "Fast, uninterrupted connectivity" },
-  { Icon: Tv, title: "Canal+ Subscription", text: "Premium TV entertainment included" },
-  { Icon: Snowflake, title: "Full Air Conditioning", text: "Cool comfort in every room" },
-  { Icon: Droplets, title: "Constant Hot Water", text: "Reliable hot water day and night" },
-  { Icon: Building2, title: "Panoramic Balconies", text: "Private balconies with city views" },
-  { Icon: ShieldCheck, title: "24/7 Security", text: "Safe, sophisticated neighborhood" },
+  { Icon: Wifi, title: "High-Speed Wi-Fi", text: "Wi-Fi for work and browsing" },
+  { Icon: Tv, title: "Canal+ Subscription", text: "TV entertainment" },
+  { Icon: Snowflake, title: "Full Air Conditioning", text: "Air conditioning" },
+  { Icon: Droplets, title: "Constant Hot Water", text: "Hot water" },
+  { Icon: Building2, title: "Panoramic Balconies", text: "Balconies; ask about the view from your room" },
+  { Icon: ShieldCheck, title: "24/7 Security", text: "Security arrangements on site" },
 ];
 
 const galleryFr: GalleryItem[] = ["Séjour", "Chambre principale", "Salon", "Cuisine ouverte", "Chambre du studio", "Balcon panoramique", "Salon TV", "Vue de la chambre", "Grand salon"].map((label, index) => ({ src: gallery[index]?.src ?? "", label }));
 const featuresFr = [
-  { ...features[0], title: "Studios ultramodernes", text: "14 studios élégants avec finitions haut de gamme, balcon privé et vue panoramique sur la ville." },
-  { ...features[1], title: "Appartements luxueux de 2 chambres", text: "3 appartements spacieux, parfaits pour les familles ou les séjours professionnels tout confort." },
-  { ...features[2], title: "Salle de conférence sur place", text: "Un espace moderne et entièrement équipé pour séminaires, réunions et événements." },
-  { ...features[3], title: "Parking privé sécurisé", text: "Un stationnement facile dans un quartier privilégié et élégant." },
+  { ...features[0], title: "Studios ultramodernes", text: "14 studios meublés. Contactez-nous pour confirmer les détails et les disponibilités." },
+  { ...features[1], title: "Appartements luxueux de 2 chambres", text: "Trois appartements pour les familles, les groupes ou les séjours prolongés." },
+  { ...features[2], title: "Salle de conférence sur place", text: "Une salle de conférence pour réunions, séminaires et petits événements." },
+  { ...features[3], title: "Parking privé sécurisé", text: "Parking disponible pour les clients." },
 ];
 const amenitiesFr: Amenity[] = [
-  { Icon: Wifi, title: "Wi-Fi haut débit", text: "Connexion rapide et ininterrompue" },
-  { Icon: Tv, title: "Abonnement Canal+", text: "Divertissement TV haut de gamme inclus" },
-  { Icon: Snowflake, title: "Climatisation complète", text: "Fraîcheur dans chaque pièce" },
-  { Icon: Droplets, title: "Eau chaude permanente", text: "Eau chaude fiable jour et nuit" },
-  { Icon: Building2, title: "Balcons panoramiques", text: "Balcons privés avec vue sur la ville" },
-  { Icon: ShieldCheck, title: "Sécurité 24 h/24", text: "Quartier sûr et élégant" },
+  { Icon: Wifi, title: "Wi-Fi haut débit", text: "Wi-Fi pour le travail et la navigation" },
+  { Icon: Tv, title: "Abonnement Canal+", text: "Télévision" },
+  { Icon: Snowflake, title: "Climatisation complète", text: "Climatisation" },
+  { Icon: Droplets, title: "Eau chaude permanente", text: "Eau chaude" },
+  { Icon: Building2, title: "Balcons panoramiques", text: "Balcons. Renseignez-vous sur la vue de votre chambre." },
+  { Icon: ShieldCheck, title: "Sécurité 24 h/24", text: "Dispositif de sécurité sur place" },
 ];
 
 function Bonamoussadi() {
@@ -124,11 +124,11 @@ function Bonamoussadi() {
               Douala · Bonamoussadi · Santa Barbara
             </span>
             <h1 className="mt-8 font-display text-5xl font-bold leading-[1.05] sm:text-6xl">
-              {fr ? "Suites haut de gamme," : "Premium Suites,"}
-              <span className="block text-gradient-amber">{fr ? "L'hospitalité réinventée" : "Redefined Hospitality"}</span>
+              {fr ? "Suites haut de gamme," : "Furnished Stays,"}
+              <span className="block text-gradient-amber">{fr ? "L'hospitalité réinventée" : "Comfort in Bonamoussadi"}</span>
             </h1>
             <p className="mt-6 max-w-xl text-muted-foreground">
-              {fr ? "14 studios ultramodernes ou 3 appartements luxueux de 2 chambres avec vue panoramique sur la ville, salle de conférence sur place et parking privé sécurisé dans l'un des quartiers les plus élégants de Douala." : "14 ultra-modern studios or 3 luxury 2-bedroom apartments with panoramic city views, an onsite conference hall, and secure private parking in one of Douala's most sophisticated neighborhoods."}
+              {fr ? "Choisissez entre des studios meublés et des appartements de deux chambres à Santa Barbara, Bonamoussadi. La résidence dispose aussi d'une salle de conférence et d'un parking." : "Choose from furnished studios or two-bedroom apartments in Santa Barbara, Bonamoussadi. The property also has a conference hall and parking."}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -162,10 +162,10 @@ function Bonamoussadi() {
 
         <section id="features" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6">
           <h2 className="font-display text-3xl font-bold sm:text-4xl">
-            {fr ? "Pensé pour " : "Built for "}<span className="text-gradient-amber">{fr ? "chaque séjour" : "every stay"}</span>
+            {fr ? "Pensé pour " : "A place for "}<span className="text-gradient-amber">{fr ? "chaque séjour" : "your stay"}</span>
           </h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            {fr ? "Du voyage d'affaires aux vacances en famille, choisissez l'espace adapté à votre séjour." : "From business travelers to vacationing families — choose the space that fits your journey."}
+            {fr ? "Pour un déplacement professionnel, une visite en famille ou quelques jours à Douala, choisissez le logement qui vous convient." : "For work, family visits, or a few days in Douala, choose the space that suits your stay."}
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {shownFeatures.map((f) => (
@@ -190,16 +190,16 @@ function Bonamoussadi() {
 
         <GalleryGrid
           items={shownGallery}
-          title={fr ? "À l'intérieur de la |résidence" : "Inside the |property"}
-          subtitle={fr ? "Faites glisser ou utilisez les flèches pour découvrir les espaces." : "Swipe or use the arrows to explore the spaces."}
+          title={fr ? "À l'intérieur de la résidence" : "Inside the property"}
+          subtitle={fr ? "Parcourez les photos pour découvrir les espaces." : "Browse the photos to see the rooms and living spaces."}
         />
 
         <section id="amenities" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6">
           <h2 className="font-display text-3xl font-bold sm:text-4xl">
-            {fr ? "Des équipements " : "Top-tier "}<span className="text-gradient-amber">{fr ? "d'exception" : "amenities"}</span>
+            {fr ? "Des équipements " : "Everyday "}<span className="text-gradient-amber">{fr ? "d'exception" : "amenities"}</span>
           </h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            {fr ? "Tout est inclus pour votre confort, votre autonomie et une expérience luxueuse." : "Everything included for comfort, autonomy, and luxury."}
+            {fr ? "Contactez-nous pour confirmer les équipements disponibles dans votre logement." : "Contact us to confirm which amenities are available in your accommodation."}
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {shownAmenities.map(({ Icon, title, text }) => (
@@ -218,7 +218,7 @@ function Bonamoussadi() {
         <PolicySection />
 
         <ContactSection
-          blurb={fr ? "Contactez-nous dès aujourd'hui pour connaître les tarifs, les disponibilités et réserver. Découvrez une nouvelle vision de l'hospitalité." : "Contact us today for rates, availability, and reservations. Experience hospitality redefined."}
+          blurb={fr ? "Contactez-nous pour les tarifs, les disponibilités ou pour organiser une visite." : "Contact us for prices, availability, or to arrange a visit."}
           primaryTel={contact.phone2Tel}
           primaryLabel={contact.phone2}
           secondaryLabel={contact.phone1}
