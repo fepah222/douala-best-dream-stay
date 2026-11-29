@@ -62,7 +62,7 @@ function Index() {
             </a>
           </nav>
           <div className="md:hidden"><PreferenceControls themeControl={false} /></div>
-          <div className="hidden md:block"><PreferenceControls /></div>
+          <div className="hidden md:block"><PreferenceControls themeControl={false} /></div>
         </div>
       </header>
 
@@ -76,7 +76,7 @@ function Index() {
                 <p className="mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#d7a46b] sm:text-xs">
                   <span className="h-px w-9 bg-[#d7a46b]" />{fr ? "Douala · Cameroun" : "Douala · Cameroon"}
                 </p>
-                <h1 className="font-display text-[clamp(3.1rem,6.5vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.055em] text-[#f6f3ec]">
+                <h1 className="font-display text-[clamp(3.1rem,6.5vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.055em] text-[#b7c9bb]">
                   {fr ? "Votre séjour," : "Feel at home"}
                   <span className="block italic text-[#d7a46b]">{fr ? "en mieux." : "in Douala."}</span>
                 </h1>
@@ -95,7 +95,7 @@ function Index() {
           <div className="relative z-20 mx-3 -mt-10 grid gap-3 sm:mx-8 sm:grid-cols-3 lg:mx-12 lg:-mt-14">
             <article className="flex min-h-[132px] items-center gap-4 rounded-2xl border border-[#315743] bg-[#204833] p-5 shadow-[0_16px_40px_-24px_rgba(0,0,0,0.45)] sm:p-6">
               <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#315743] text-[#d7a46b]"><BedDouble className="h-7 w-7" /></span>
-              <div><h2 className="font-display text-xl font-semibold">{fr ? "Studios meublés" : "Furnished Studios"}</h2><p className="mt-1 text-xs leading-5 text-[#c6d2c7]">{fr ? "Pratiques et confortables" : "Practical and comfortable"}</p><Link to="/bepanda" className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#d7a46b]">{fr ? "Découvrir" : "Explore"} <ArrowUpRight className="h-3 w-3" /></Link></div>
+              <div><h2 className="font-display text-xl font-semibold">{fr ? "Studios meublés" : "Furnished Studios"}</h2><p className="mt-1 text-xs leading-5 text-[#a3b8a8]">{fr ? "Pratiques et confortables" : "Practical and comfortable"}</p><Link to="/bepanda" className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#d7a46b]">{fr ? "Découvrir" : "Explore"} <ArrowUpRight className="h-3 w-3" /></Link></div>
             </article>
             <article className="flex min-h-[132px] items-center gap-4 rounded-2xl border border-[#315743] bg-[#204833] p-5 shadow-[0_16px_40px_-24px_rgba(0,0,0,0.45)] sm:p-6">
               <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#315743] text-[#d7a46b]"><Building2 className="h-7 w-7" /></span>
@@ -122,7 +122,7 @@ function Index() {
               <Link key={item.title} to={item.to} className="group overflow-hidden rounded-xl border border-[#315743] bg-[#204833] shadow-[0_12px_34px_-26px_rgba(0,0,0,0.5)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_-24px_rgba(44,39,29,0.3)]">
                 <div className="relative overflow-hidden bg-[#315743]">
                   <img src={item.image} alt={item.alt} className="aspect-[1.18/1] w-full object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <span className="absolute left-3 top-3 rounded-full bg-[#173d2d]/95 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.14em] text-[#d8e1d8]">{index < 2 ? (fr ? "Emplacement" : "Location") : (fr ? "Intérieur" : "Interior")}</span>
+                  <span className="absolute left-3 top-3 rounded-full bg-[#173d2d]/95 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.14em] text-[#b7c9bb]">{index < 2 ? (fr ? "Emplacement" : "Location") : (fr ? "Intérieur" : "Interior")}</span>
                 </div>
                 <div className="p-4 sm:p-5">
                   <h3 className="font-display text-xl font-semibold text-[#f6f3ec]">{item.title}</h3>
