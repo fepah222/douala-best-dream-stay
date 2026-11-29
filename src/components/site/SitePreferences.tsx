@@ -56,7 +56,7 @@ export function useSitePreferences() {
   return context;
 }
 
-export function PreferenceControls() {
+export function PreferenceControls({ themeControl = true }: { themeControl?: boolean }) {
   const { language, setLanguage, theme, toggleTheme } = useSitePreferences();
   const isFrench = language === "fr";
   const themeLabel = theme === "dark" ? (isFrench ? "Mode clair" : "Light mode") : isFrench ? "Mode sombre" : "Dark mode";
