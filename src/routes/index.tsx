@@ -69,7 +69,7 @@ function Index() {
       <main>
         <section className="relative mx-auto max-w-[1440px] px-4 pt-4 sm:px-7 sm:pt-7 lg:px-10">
           <div className="relative min-h-[490px] overflow-hidden rounded-[1.4rem] bg-[#173d2d] sm:min-h-[570px] lg:min-h-[630px]">
-            <img src={images.living3} alt="Bright and welcoming furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center" />
+            <img src={images.living3} alt="Furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center brightness-[0.78] contrast-[1.12] saturate-[1.08]" />\n            <div className="absolute inset-0 bg-gradient-to-r from-[#173d2d]/55 via-[#173d2d]/25 to-transparent" aria-hidden="true" />
             
             <div className="relative z-10 flex min-h-[490px] items-center px-6 py-14 sm:min-h-[570px] sm:px-12 lg:min-h-[630px] lg:px-16">
               <div className="max-w-[590px]">
@@ -125,7 +125,7 @@ function Index() {
                   <span className="absolute left-3 top-3 rounded-full bg-[#173d2d]/95 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.14em] text-[#b7c9bb]">{index < 2 ? (fr ? "Emplacement" : "Location") : (fr ? "Intérieur" : "Interior")}</span>
                 </div>
                 <div className="p-4 sm:p-5">
-                  <h3 className="font-display text-xl font-semibold text-[#f6f3ec]">{item.title}</h3>
+                  <h3 className="font-display text-xl font-semibold text-[#b7c9bb]">{item.title}</h3>
                   <p className="mt-1 text-xs text-[#c6d2c7]">{item.subtitle}</p>
                   <span className="mt-4 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.13em] text-[#d7a46b]">{fr ? "Voir les détails" : "Explore details"} <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" /></span>
                 </div>
