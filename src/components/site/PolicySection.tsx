@@ -10,7 +10,7 @@ export function PolicySection() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <h2 className="font-display text-3xl font-bold sm:text-4xl">{fr ? "Règlement de la maison" : "Guesthouse Policy"}</h2>
         <p className="mt-3 max-w-3xl text-muted-foreground">
-          {fr ? "Bienvenue et merci d'avoir choisi notre maison d'hôtes. Respectez ces règles simples pour le confort de tous." : "Welcome — thank you for choosing our guesthouse. Please follow these simple rules to help everyone have a pleasant stay."}
+          {fr ? "Bienvenue dans notre maison d'hôtes. Merci de lire le règlement et de contribuer au confort de tous dans les espaces communs." : "Welcome to our guesthouse. Please read these house rules and help keep the shared spaces comfortable for everyone."}
         </p>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2">
