@@ -44,24 +44,24 @@ function Index() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#173d2d] text-[#f6f3ec]">
+    <div className="min-h-screen bg-[#173d2d] text-[#b7c9bb]">
       <header className="relative z-30 border-b border-[#315743] bg-[#173d2d]">
         <div className="mx-auto flex min-h-[76px] max-w-[1440px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
           <Link to="/" className="flex items-center gap-3" aria-label="Douala Best Dreams home">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#244b37] font-display text-lg text-white">D</span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#244b37] font-display text-lg text-[#b7c9bb]">D</span>
             <span className="leading-tight">
               <span className="block font-display text-lg font-semibold tracking-tight sm:text-xl">Douala Best Dreams</span>
-              <span className="mt-0.5 block text-[9px] font-semibold uppercase tracking-[0.24em] text-[#c6d2c7]">Furnished stays · Douala</span>
+              <span className="mt-0.5 block text-[9px] font-semibold uppercase tracking-[0.24em] text-[#a3b8a8]">Furnished stays · Douala</span>
             </span>
           </Link>
-          <nav className="hidden items-center gap-7 text-sm text-[#d8e1d8] md:flex">
+          <nav className="hidden items-center gap-7 text-sm text-[#b7c9bb] md:flex">
             <a href="#collections" className="transition-colors hover:text-[#d7a46b]">{fr ? "Nos logements" : "Our stays"}</a>
             <a href="#about" className="transition-colors hover:text-[#d7a46b]">{fr ? "À propos" : "About"}</a>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#c38b55] px-5 py-3 text-xs font-semibold text-[#173d2d] transition-colors hover:bg-[#d6a16b]">
               <MessageCircle className="h-4 w-4" />{fr ? "Réserver" : "Book now"}
             </a>
           </nav>
-          <div className="md:hidden"><PreferenceControls /></div>
+          <div className="md:hidden"><PreferenceControls themeControl={false} /></div>
           <div className="hidden md:block"><PreferenceControls /></div>
         </div>
       </header>
@@ -80,7 +80,7 @@ function Index() {
                   {fr ? "Votre séjour," : "Feel at home"}
                   <span className="block italic text-[#d7a46b]">{fr ? "en mieux." : "in Douala."}</span>
                 </h1>
-                <p className="mt-6 max-w-md text-sm leading-7 text-[#e0e8df] sm:text-base sm:leading-8">
+                <p className="mt-6 max-w-md text-sm leading-7 text-[#b7c9bb] sm:text-base sm:leading-8">
                   {fr
                     ? "Des studios meublés et des appartements confortables pour vos séjours courts ou prolongés à Douala."
                     : "Furnished studios and apartments in Bépanda and Bonamoussadi for short visits or longer stays in Douala."}
@@ -114,7 +114,7 @@ function Index() {
               <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.26em] text-[#d7a46b]">{fr ? "Trouvez votre espace" : "Find your space"}</p>
               <h2 className="font-display text-3xl font-medium tracking-tight sm:text-4xl">{fr ? "Nos logements" : "Featured Stays"}</h2>
             </div>
-            <p className="max-w-md text-sm leading-6 text-[#7b7468]">{fr ? "Explorez nos espaces meublés et choisissez l'emplacement qui convient à votre séjour." : "Browse the photos and details for our two locations in Douala."}</p>
+            <p className="max-w-md text-sm leading-6 text-[#a3b8a8]">{fr ? "Explorez nos espaces meublés et choisissez l'emplacement qui convient à votre séjour." : "Browse the photos and details for our two locations in Douala."}</p>
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
@@ -139,14 +139,14 @@ function Index() {
             <div>
               <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.25em] text-[#d7a46b]">{fr ? "Un séjour sans complication" : "Two locations in Douala"}</p>
               <h2 className="font-display text-3xl font-medium sm:text-4xl">{fr ? "Besoin d'aide pour choisir ?" : "Need help choosing your stay?"}</h2>
-              <p className="mt-3 max-w-xl text-sm leading-7 text-[#d0dbd0]">{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Contact us on WhatsApp to ask about dates, prices, or the accommodation."}</p>
+              <p className="mt-3 max-w-xl text-sm leading-7 text-[#b7c9bb]">{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Contact us on WhatsApp to ask about dates, prices, or the accommodation."}</p>
             </div>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-3 self-start rounded-xl bg-[#c38b55] px-7 py-4 text-sm font-semibold text-[#173d2d] transition-colors hover:bg-[#d6a16b] md:self-center"><MessageCircle className="h-4 w-4" />{fr ? "Discuter sur WhatsApp" : "Chat on WhatsApp"} <ArrowUpRight className="h-4 w-4" /></a>
           </div>
         </section>
       </main>
 
-      <div className="bg-[#292820] text-[#eee9df]"><SiteFooter /></div>
+      <div className="bg-[#173d2d] text-[#b7c9bb]"><SiteFooter forest /></div>
     </div>
   );
 }
