@@ -76,11 +76,11 @@ function Index() {
                 <p className="mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#d7a46b] sm:text-xs">
                   <span className="h-px w-9 bg-[#d7a46b]" />{fr ? "Douala · Cameroun" : "Douala · Cameroon"}
                 </p>
-                <h1 className="font-display text-[clamp(3.1rem,6.5vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.055em] text-[#b7c9bb]">
+                <h1 className="font-display text-[clamp(3.1rem,6.5vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.055em] text-[#173d2d]">
                   {fr ? "Votre séjour," : "Feel at home"}
-                  <span className="block italic text-[#d7a46b]">{fr ? "en mieux." : "in Douala."}</span>
+                  <span className="block italic text-[#9f6c3e]">{fr ? "en mieux." : "in Douala."}</span>
                 </h1>
-                <p className="mt-6 max-w-md text-sm leading-7 text-[#b7c9bb] sm:text-base sm:leading-8">
+                <p className="mt-6 max-w-md text-sm leading-7 text-[#173d2d] sm:text-base sm:leading-8">
                   {fr
                     ? "Des studios meublés et des appartements confortables pour vos séjours courts ou prolongés à Douala."
                     : "Furnished studios and apartments in Bépanda and Bonamoussadi for short visits or longer stays in Douala."}
