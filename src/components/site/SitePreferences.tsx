@@ -78,15 +78,17 @@ export function PreferenceControls({ themeControl = true }: { themeControl?: boo
             {option.toUpperCase()}
           </Button>
         ))}
-        <span className="mx-0.5 h-4 w-px bg-border" aria-hidden="true" />
-        <Tooltip>
-          <TooltipTrigger asChild>
-            <Button type="button" variant="ghost" size="icon" onClick={toggleTheme} aria-label={themeLabel} className="h-7 w-7">
-              {theme === "dark" ? <Sun /> : <Moon />}
-            </Button>
-          </TooltipTrigger>
-          <TooltipContent>{themeLabel}</TooltipContent>
-        </Tooltip>
+        {themeControl && <>
+          <span className="mx-0.5 h-4 w-px bg-border" aria-hidden="true" />
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button type="button" variant="ghost" size="icon" onClick={toggleTheme} aria-label={themeLabel} className="h-7 w-7">
+                {theme === "dark" ? <Sun /> : <Moon />}
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent>{themeLabel}</TooltipContent>
+          </Tooltip>
+        </>}
       </div>
     </TooltipProvider>
   );
