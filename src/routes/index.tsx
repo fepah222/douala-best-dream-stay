@@ -62,7 +62,7 @@ function Index() {
             </a>
           </nav>
           <div className="md:hidden"><PreferenceControls themeControl={false} forest /></div>
-          <div className="hidden md:block"><PreferenceControls themeControl={false} /></div>
+          <div className="hidden md:block"><PreferenceControls themeControl={false} forest /></div>
         </div>
       </header>
 
