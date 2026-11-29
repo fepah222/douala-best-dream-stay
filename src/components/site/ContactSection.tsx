@@ -73,7 +73,7 @@ export function SiteFooter({ forest = false }: { forest?: boolean }) {
           <a href={`tel:${contact.phone1Tel}`} className={`flex items-center gap-2 ${forest ? "hover:text-[#d7a46b]" : "hover:text-foreground"}`}>
             <Phone className="h-4 w-4" /> {contact.phone1}
           </a>
-          <a href={`tel:${contact.phone2Tel}`} className="flex items-center gap-2 hover:text-foreground">
+          <a href={`tel:${contact.phone2Tel}`} className={`flex items-center gap-2 ${forest ? "hover:text-[#d7a46b]" : "hover:text-foreground"}`}>
             <Phone className="h-4 w-4" /> {contact.phone2}
           </a>
           <a href={`mailto:${contact.email}`} className="flex items-center gap-2 hover:text-foreground">
@@ -93,7 +93,7 @@ export function SiteFooter({ forest = false }: { forest?: boolean }) {
             href={contact.tiktok2}
             target="_blank"
             rel="noreferrer"
-            className="rounded-full border border-border px-4 py-1.5 hover:text-foreground"
+            className={`rounded-full border px-4 py-1.5 ${forest ? "border-[#315743] hover:text-[#d7a46b]" : "border-border hover:text-foreground"}`}
           >
             TikTok · {fr ? "Visite 2" : "Tour 2"}
           </a>
