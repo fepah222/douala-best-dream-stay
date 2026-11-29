@@ -20,13 +20,13 @@ export const Route = createFileRoute("/bepanda")({
       {
         name: "description",
         content:
-          "Two premium fully furnished studios at Bépanda, Clinique Etienno, Douala. 24/7 security, Wi-Fi, AC and standby generator.",
+          "Two furnished studios near Clinique Etienno in Bépanda, Douala. Contact us to confirm available amenities and dates.",
       },
       { property: "og:title", content: "Bépanda Guest House — Furnished Studios in Douala" },
       {
         property: "og:description",
         content:
-          "Luxury and comfort, fully furnished. Premium studios for expatriates, tourists and professionals in Douala.",
+          "Two furnished studios in Bépanda, Douala, for short or extended stays.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -69,12 +69,12 @@ const features = [
 ];
 
 const amenities: Amenity[] = [
-  { Icon: Wifi, title: "High-Speed Wi-Fi", text: "Uninterrupted global connectivity" },
-  { Icon: ShieldCheck, title: "24/7 Security", text: "On-site personnel around the clock" },
-  { Icon: Zap, title: "Standby Generator", text: "Automatic backup — never lose power" },
-  { Icon: Snowflake, title: "Air Conditioning", text: "Cool comfort in every room" },
-  { Icon: Tv, title: "Smart TV", text: "Flat-screen entertainment" },
-  { Icon: MapPin, title: "Prime Access", text: "On the paved main road" },
+  { Icon: Wifi, title: "High-Speed Wi-Fi", text: "Wi-Fi for work and browsing" },
+  { Icon: ShieldCheck, title: "24/7 Security", text: "Security arrangements on site" },
+  { Icon: Zap, title: "Standby Generator", text: "Generator backup" },
+  { Icon: Snowflake, title: "Air Conditioning", text: "Air conditioning" },
+  { Icon: Tv, title: "Smart TV", text: "Television" },
+  { Icon: MapPin, title: "Prime Access", text: "Near the main paved road" },
 ];
 
 const galleryFr: GalleryItem[] = ["Salon", "Chambre", "Cuisine", "Espace détente", "Salle de bain", "Canapé-lit", "Kitchenette"].map((label, index) => ({ src: gallery[index]?.src ?? "", label }));
@@ -85,12 +85,12 @@ const featuresFr = [
   { ...features[3], title: "Salle de bain moderne", text: "Entièrement carrelée avec un système de douche à eau chaude fonctionnel." },
 ];
 const amenitiesFr: Amenity[] = [
-  { Icon: Wifi, title: "Wi-Fi haut débit", text: "Connexion mondiale ininterrompue" },
-  { Icon: ShieldCheck, title: "Sécurité 24 h/24", text: "Personnel sur place en permanence" },
-  { Icon: Zap, title: "Groupe électrogène", text: "Alimentation de secours automatique" },
-  { Icon: Snowflake, title: "Climatisation", text: "Fraîcheur dans chaque pièce" },
-  { Icon: Tv, title: "Smart TV", text: "Divertissement sur écran plat" },
-  { Icon: MapPin, title: "Accès privilégié", text: "Sur la route principale goudronnée" },
+  { Icon: Wifi, title: "Wi-Fi haut débit", text: "Wi-Fi pour le travail et la navigation" },
+  { Icon: ShieldCheck, title: "Sécurité 24 h/24", text: "Dispositif de sécurité sur place" },
+  { Icon: Zap, title: "Groupe électrogène", text: "Groupe électrogène de secours" },
+  { Icon: Snowflake, title: "Climatisation", text: "Climatisation" },
+  { Icon: Tv, title: "Smart TV", text: "Télévision" },
+  { Icon: MapPin, title: "Accès privilégié", text: "Près de la route principale goudronnée" },
 ];
 
 function Bepanda() {
@@ -126,7 +126,7 @@ function Bepanda() {
               <span className="block text-gradient-amber">{fr ? "Entièrement meublé" : "Fully Furnished"}</span>
             </h1>
             <p className="mt-6 max-w-xl text-muted-foreground">
-              {fr ? "Deux studios haut de gamme conçus selon les normes internationales. Parfaits pour les expatriés, touristes et professionnels à la recherche d'un séjour moderne et sécurisé à Douala." : "Two premium studios designed to international standards. Perfect for expatriates, tourists, and professionals seeking a secure, modern stay in Douala."}
+              {fr ? "Deux studios haut de gamme conçus selon les normes internationales. Parfaits pour les expatriés, touristes et professionnels à la recherche d'un séjour moderne et sécurisé à Douala." : "Two furnished studios near Clinique Etienno in Bépanda, suitable for short visits or longer stays."}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -163,7 +163,7 @@ function Bepanda() {
             {fr ? "Pensé pour votre " : "Designed for "}<span className="text-gradient-amber">{fr ? "confort" : "comfort"}</span>
           </h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            {fr ? "Chaque détail a été pensé, de la literie douillette à la cuisine équipée : votre maison loin de chez vous." : "Every detail considered. From the plush bedding to the equipped kitchen — your home away from home."}
+            {fr ? "Chaque détail a été pensé, de la literie douillette à la cuisine équipée : votre maison loin de chez vous." : "Furnished living spaces with a bedroom and kitchen. Contact us for details about the facilities."}
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {shownFeatures.map((f) => (
@@ -188,16 +188,16 @@ function Bepanda() {
 
         <GalleryGrid
           items={shownGallery}
-          title={fr ? "À l'intérieur des |studios" : "Inside the |studios"}
-          subtitle={fr ? "Faites glisser ou utilisez les flèches pour découvrir chaque pièce." : "Swipe or use the arrows to explore each room."}
+          title={fr ? "À l'intérieur des studios" : "Inside the studios"}
+          subtitle={fr ? "Parcourez les photos pour découvrir les pièces." : "Browse the photos to see each room."}
         />
 
         <section id="amenities" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6">
           <h2 className="font-display text-3xl font-bold sm:text-4xl">
-            {fr ? "Des équipements " : "Premium "}<span className="text-gradient-amber">{fr ? "haut de gamme" : "amenities"}</span>
+            {fr ? "Des équipements " : "Guest-house "}<span className="text-gradient-amber">{fr ? "haut de gamme" : "amenities"}</span>
           </h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            {fr ? "Tout est inclus pour que vous vous sentiez chez vous dès le premier jour." : "Everything included — so you can settle in and feel at home from day one."}
+            {fr ? "Contactez-nous pour confirmer les équipements disponibles dans votre studio." : "Contact us to confirm which amenities are available in the studio."}
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {shownAmenities.map(({ Icon, title, text }) => (
@@ -216,7 +216,7 @@ function Bepanda() {
         <PolicySection />
 
         <ContactSection
-          blurb={fr ? "Contactez-nous dès aujourd'hui pour connaître les tarifs, les disponibilités et réserver. Nous répondons rapidement." : "Contact us today for rates, availability, and reservations. We respond promptly."}
+          blurb={fr ? "Contactez-nous pour les tarifs, les disponibilités ou pour organiser une visite." : "Contact us for prices, availability, or to arrange a visit."}
           primaryTel={contact.phone1Tel}
           primaryLabel="671 300 185"
           secondaryLabel="675 535 727"
