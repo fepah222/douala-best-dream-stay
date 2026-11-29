@@ -63,14 +63,14 @@ export function ContactSection({
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ forest = false }: { forest?: boolean }) {
   const { language } = useSitePreferences();
   const fr = language === "fr";
   return (
-    <footer className="border-t border-border py-10">
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 text-sm text-muted-foreground sm:px-6">
+    <footer className={`border-t py-10 ${forest ? "border-[#315743] bg-[#173d2d]" : "border-border"}`}>
+      <div className={`mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 text-sm sm:px-6 ${forest ? "text-[#a3b8a8]" : "text-muted-foreground"}`}>
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
-          <a href={`tel:${contact.phone1Tel}`} className="flex items-center gap-2 hover:text-foreground">
+          <a href={`tel:${contact.phone1Tel}`} className={`flex items-center gap-2 ${forest ? "hover:text-[#d7a46b]" : "hover:text-foreground"}`}>
             <Phone className="h-4 w-4" /> {contact.phone1}
           </a>
           <a href={`tel:${contact.phone2Tel}`} className="flex items-center gap-2 hover:text-foreground">
@@ -85,7 +85,7 @@ export function SiteFooter() {
             href={contact.tiktok1}
             target="_blank"
             rel="noreferrer"
-            className="rounded-full border border-border px-4 py-1.5 hover:text-foreground"
+            className={`rounded-full border px-4 py-1.5 ${forest ? "border-[#315743] hover:text-[#d7a46b]" : "border-border hover:text-foreground"}`}
           >
             TikTok · {fr ? "Visite 1" : "Tour 1"}
           </a>
