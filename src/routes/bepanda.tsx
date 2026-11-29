@@ -16,13 +16,13 @@ type Amenity = {
 export const Route = createFileRoute("/bepanda")({
   head: () => ({
     meta: [
-      { title: "Bépanda Guest House — Furnished Studios in Douala" },
+      { title: "Bépanda Guest House | Furnished Studios in Douala" },
       {
         name: "description",
         content:
           "Two furnished studios near Clinique Etienno in Bépanda, Douala. Contact us to confirm available amenities and dates.",
       },
-      { property: "og:title", content: "Bépanda Guest House — Furnished Studios in Douala" },
+      { property: "og:title", content: "Bépanda Guest House | Furnished Studios in Douala" },
       {
         property: "og:description",
         content:
