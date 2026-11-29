@@ -16,13 +16,13 @@ type Amenity = {
 export const Route = createFileRoute("/bonamoussadi")({
   head: () => ({
     meta: [
-      { title: "Bonamoussadi Guest House — Premium Suites in Douala" },
+      { title: "Bonamoussadi Guest House | Furnished Stays in Douala" },
       {
         name: "description",
         content:
           "14 furnished studios and 3 two-bedroom apartments in Santa Barbara, Bonamoussadi, Douala, with a conference hall and parking.",
       },
-      { property: "og:title", content: "Bonamoussadi Guest House — Premium Suites in Douala" },
+      { property: "og:title", content: "Bonamoussadi Guest House | Furnished Stays in Douala" },
       {
         property: "og:description",
         content:
