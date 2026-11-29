@@ -69,8 +69,7 @@ function Index() {
       <main>
         <section className="relative mx-auto max-w-[1440px] px-4 pt-4 sm:px-7 sm:pt-7 lg:px-10">
           <div className="relative min-h-[490px] overflow-hidden rounded-[1.4rem] bg-[#173d2d] sm:min-h-[570px] lg:min-h-[630px]">
-            <img src={images.living3} alt="Furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center brightness-[0.78] contrast-[1.12] saturate-[1.08]" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#173d2d]/55 via-[#173d2d]/25 to-transparent" aria-hidden="true" />
+            <img src={images.living3} alt="Furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center" />
             
             <div className="relative z-10 flex min-h-[490px] items-center px-6 py-14 sm:min-h-[570px] sm:px-12 lg:min-h-[630px] lg:px-16">
               <div className="max-w-[590px]">
@@ -135,12 +134,12 @@ function Index() {
           </div>
         </section>
 
-        <section id="about" className="bg-[#204833] px-5 py-14 sm:px-8 sm:py-16 lg:px-12">
+        <section id="about" className="px-5 py-14 sm:px-8 sm:py-16 lg:px-12" style={{ backgroundColor: "#173d2d" }}>
           <div className="mx-auto flex max-w-[1320px] flex-col justify-between gap-6 md:flex-row md:items-center">
             <div>
               <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.25em] text-[#d7a46b]">{fr ? "Un séjour sans complication" : "Two locations in Douala"}</p>
-              <h2 className="font-display text-3xl font-medium sm:text-4xl">{fr ? "Besoin d'aide pour choisir ?" : "Need help choosing your stay?"}</h2>
-              <p className="mt-3 max-w-xl text-sm leading-7 text-[#b7c9bb]">{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Contact us on WhatsApp to ask about dates, prices, or the accommodation."}</p>
+              <h2 className="font-display text-3xl font-medium sm:text-4xl" style={{ color: "#d2ded5" }}>{fr ? "Besoin d'aide pour choisir ?" : "Need help choosing your stay?"}</h2>
+              <p className="mt-3 max-w-xl text-sm leading-7" style={{ color: "#b7c9bb" }}>{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Contact us on WhatsApp to ask about dates, prices, or the accommodation."}</p>
             </div>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-3 self-start rounded-xl bg-[#c38b55] px-7 py-4 text-sm font-semibold text-[#173d2d] transition-colors hover:bg-[#d6a16b] md:self-center"><MessageCircle className="h-4 w-4" />{fr ? "Discuter sur WhatsApp" : "Chat on WhatsApp"} <ArrowUpRight className="h-4 w-4" /></a>
           </div>
