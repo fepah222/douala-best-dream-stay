@@ -61,7 +61,7 @@ function Index() {
               <MessageCircle className="h-4 w-4" />{fr ? "Réserver" : "Book now"}
             </a>
           </nav>
-          <div className="md:hidden"><PreferenceControls themeControl={false} /></div>
+          <div className="md:hidden"><PreferenceControls themeControl={false} forest /></div>
           <div className="hidden md:block"><PreferenceControls themeControl={false} /></div>
         </div>
       </header>
