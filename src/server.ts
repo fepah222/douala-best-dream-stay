@@ -18,7 +18,7 @@ function applySecurityHeaders(response: Response, request: Request): Response {
   headers.set("X-Permitted-Cross-Domain-Policies", "none");
   headers.set("Content-Security-Policy", "frame-ancestors 'none'; object-src 'none'; base-uri 'self'");
   if (new URL(request.url).protocol === "https:") {
-    headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+    headers.set("Strict-Transport-Security", "max-age=31536000");
   }
   return new Response(response.body, {
     status: response.status,
