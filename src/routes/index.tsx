@@ -69,7 +69,8 @@ function Index() {
       <main>
         <section className="relative mx-auto max-w-[1440px] px-4 pt-4 sm:px-7 sm:pt-7 lg:px-10">
           <div className="relative min-h-[490px] overflow-hidden rounded-[1.4rem] bg-[#173d2d] sm:min-h-[570px] lg:min-h-[630px]">
-            <img src={images.living3} alt="Furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center brightness-[0.78] contrast-[1.12] saturate-[1.08]" />\n            <div className="absolute inset-0 bg-gradient-to-r from-[#173d2d]/55 via-[#173d2d]/25 to-transparent" aria-hidden="true" />
+            <img src={images.living3} alt="Furnished guest-house living room" className="absolute inset-0 h-full w-full object-cover object-center brightness-[0.78] contrast-[1.12] saturate-[1.08]" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#173d2d]/55 via-[#173d2d]/25 to-transparent" aria-hidden="true" />
             
             <div className="relative z-10 flex min-h-[490px] items-center px-6 py-14 sm:min-h-[570px] sm:px-12 lg:min-h-[630px] lg:px-16">
               <div className="max-w-[590px]">
