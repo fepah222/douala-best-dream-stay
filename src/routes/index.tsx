@@ -83,7 +83,7 @@ function Index() {
                 <p className="mt-6 max-w-md text-sm leading-7 text-[#625d52] sm:text-base sm:leading-8">
                   {fr
                     ? "Des studios meublés et des appartements confortables pour vos séjours courts ou prolongés à Douala."
-                    : "Furnished studios and comfortable apartments for short visits, business trips and longer stays in Douala."}
+                    : "Furnished studios and apartments in Bépanda and Bonamoussadi for short visits or longer stays in Douala."}
                 </p>
                 <a href="#collections" className="mt-8 inline-flex items-center gap-3 rounded-xl bg-[#bd8055] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-[#8b5b3b]/20 transition-all hover:-translate-y-0.5 hover:bg-[#a96d45]">
                   {fr ? "Découvrir nos logements" : "Explore our stays"} <ArrowUpRight className="h-4 w-4" />
@@ -114,7 +114,7 @@ function Index() {
               <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.26em] text-[#a66d48]">{fr ? "Trouvez votre espace" : "Find your space"}</p>
               <h2 className="font-display text-3xl font-medium tracking-tight sm:text-4xl">{fr ? "Nos logements" : "Featured Stays"}</h2>
             </div>
-            <p className="max-w-md text-sm leading-6 text-[#7b7468]">{fr ? "Explorez nos espaces meublés et choisissez l'emplacement qui convient à votre séjour." : "Explore our furnished spaces and choose the location that suits your stay."}</p>
+            <p className="max-w-md text-sm leading-6 text-[#7b7468]">{fr ? "Explorez nos espaces meublés et choisissez l'emplacement qui convient à votre séjour." : "Browse the photos and details for our two locations in Douala."}</p>
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
@@ -137,9 +137,9 @@ function Index() {
         <section id="about" className="bg-[#eae5db] px-5 py-14 sm:px-8 sm:py-16 lg:px-12">
           <div className="mx-auto flex max-w-[1320px] flex-col justify-between gap-6 md:flex-row md:items-center">
             <div>
-              <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.25em] text-[#a66d48]">{fr ? "Un séjour sans complication" : "A stay made simple"}</p>
+              <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.25em] text-[#a66d48]">{fr ? "Un séjour sans complication" : "Two locations in Douala"}</p>
               <h2 className="font-display text-3xl font-medium sm:text-4xl">{fr ? "Besoin d'aide pour choisir ?" : "Need help choosing your stay?"}</h2>
-              <p className="mt-3 max-w-xl text-sm leading-7 text-[#746d61]">{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Message us on WhatsApp for availability and help arranging your booking."}</p>
+              <p className="mt-3 max-w-xl text-sm leading-7 text-[#746d61]">{fr ? "Écrivez-nous sur WhatsApp pour connaître les disponibilités et obtenir de l'aide pour votre réservation." : "Contact us on WhatsApp to ask about dates, prices, or the accommodation."}</p>
             </div>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-3 self-start rounded-xl bg-[#394337] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#52604c] md:self-center"><MessageCircle className="h-4 w-4" />{fr ? "Discuter sur WhatsApp" : "Chat on WhatsApp"} <ArrowUpRight className="h-4 w-4" /></a>
           </div>
