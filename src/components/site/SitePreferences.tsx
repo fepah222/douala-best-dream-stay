@@ -56,15 +56,15 @@ export function useSitePreferences() {
   return context;
 }
 
-export function PreferenceControls({ themeControl = true }: { themeControl?: boolean }) {
+export function PreferenceControls({ themeControl = true, forest = false }: { themeControl?: boolean; forest?: boolean }) {
   const { language, setLanguage, theme, toggleTheme } = useSitePreferences();
   const isFrench = language === "fr";
   const themeLabel = theme === "dark" ? (isFrench ? "Mode clair" : "Light mode") : isFrench ? "Mode sombre" : "Dark mode";
 
   return (
     <TooltipProvider delayDuration={300}>
-      <div className="flex h-9 items-center rounded-md border border-border bg-background/70 p-0.5 shadow-sm backdrop-blur" aria-label={isFrench ? "Préférences du site" : "Site preferences"}>
-        <Languages className="ml-1.5 h-3.5 w-3.5 text-muted-foreground" aria-hidden="true" />
+      <div className={`flex h-9 items-center rounded-md border p-0.5 shadow-sm ${forest ? "border-[#315743] bg-[#204833]" : "border-border bg-background/70 backdrop-blur"}`} aria-label={isFrench ? "Préférences du site" : "Site preferences"}>
+        <Languages className={`ml-1.5 h-3.5 w-3.5 ${forest ? "text-[#a3b8a8]" : "text-muted-foreground"}`} aria-hidden="true" />
         {(["en", "fr"] as const).map((option) => (
           <Button
             key={option}
@@ -73,16 +73,16 @@ export function PreferenceControls({ themeControl = true }: { themeControl?: boo
             size="sm"
             aria-pressed={language === option}
             onClick={() => setLanguage(option)}
-            className={`h-7 min-w-8 px-1.5 ${language === option ? "bg-secondary text-foreground" : "text-muted-foreground"}`}
+            className={`h-7 min-w-8 px-1.5 ${forest ? (language === option ? "bg-[#315743] text-[#b7c9bb]" : "text-[#a3b8a8]") : (language === option ? "bg-secondary text-foreground" : "text-muted-foreground")}`}
           >
             {option.toUpperCase()}
           </Button>
         ))}
         {themeControl && <>
-          <span className="mx-0.5 h-4 w-px bg-border" aria-hidden="true" />
+          <span className={`mx-0.5 h-4 w-px ${forest ? "bg-[#315743]" : "bg-border"}`} aria-hidden="true" />
           <Tooltip>
             <TooltipTrigger asChild>
-              <Button type="button" variant="ghost" size="icon" onClick={toggleTheme} aria-label={themeLabel} className="h-7 w-7">
+              <Button type="button" variant="ghost" size="icon" onClick={toggleTheme} aria-label={themeLabel} className={`h-7 w-7 ${forest ? "text-[#a3b8a8]" : ""}`}>
                 {theme === "dark" ? <Sun /> : <Moon />}
               </Button>
             </TooltipTrigger>
