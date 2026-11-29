@@ -60,8 +60,7 @@ export function GalleryGrid({
   return (
     <section id="gallery" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-20 sm:px-6">
       <h2 className="font-display text-3xl font-bold sm:text-4xl">
-        {title.split("|")[0]}
-        <span className="text-gradient-amber">{title.split("|")[1]}</span>
+        {title}
       </h2>
       <p className="mt-3 max-w-2xl text-muted-foreground">{subtitle}</p>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
